@@ -1,0 +1,11 @@
+
+*.pyc
+.claude/settings.local.json
+fpl_cache/gw_1_data.json
+*.json
+fpl_cache/league_2011339/gw_1_data.json
+get_ballard_data.py
+*.html
+test_gameweek.py
+mini-league-codes.txt
+fpl_cache/league_2011339/gw_1_data.json
